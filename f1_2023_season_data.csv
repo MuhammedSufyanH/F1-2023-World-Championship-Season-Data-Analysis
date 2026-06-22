@@ -1,0 +1,221 @@
+Round,Race_Name,Country,Circuit,Circuit_Type,Laps,Driver_Code,Driver_Name,Team,Nationality,Qualifying_Position,Qualifying_Time_s,Pole_Gap_s,Race_Position,Race_Points,Fastest_Lap,Fastest_Lap_Points,Laps_Completed,DNF,DNF_Reason,Grid_vs_Finish_Delta,Cumulative_Points,Cumulative_Position
+1,Bahrain GP,Bahrain,Bahrain International Circuit,Street,57,VER,Max Verstappen,Red Bull,Dutch,1,87.905,0.084,2,18,YES,1,57,NO,,-1,19,1
+1,Bahrain GP,Bahrain,Bahrain International Circuit,Street,57,PER,Sergio Perez,Red Bull,Mexican,2,88.123,0.163,6,8,NO,0,57,NO,,-4,8,2
+1,Bahrain GP,Bahrain,Bahrain International Circuit,Street,57,ALO,Fernando Alonso,Aston Martin,Spanish,4,88.263,0.360,4,12,NO,0,57,NO,,0,12,2
+1,Bahrain GP,Bahrain,Bahrain International Circuit,Street,57,HAM,Lewis Hamilton,Mercedes,British,6,88.300,0.395,DNF,0,NO,0,32,YES,Collision,,0,4
+1,Bahrain GP,Bahrain,Bahrain International Circuit,Street,57,SAI,Carlos Sainz,Ferrari,Spanish,3,88.286,0.240,1,25,NO,0,57,NO,,2,25,1
+1,Bahrain GP,Bahrain,Bahrain International Circuit,Street,57,LEC,Charles Leclerc,Ferrari,Monegasque,5,88.034,0.374,9,2,NO,0,57,NO,,-4,2,5
+1,Bahrain GP,Bahrain,Bahrain International Circuit,Street,57,NOR,Lando Norris,McLaren,British,7,88.253,0.409,5,10,NO,0,57,NO,,2,10,4
+1,Bahrain GP,Bahrain,Bahrain International Circuit,Street,57,RUS,George Russell,Mercedes,British,9,88.318,0.479,3,15,NO,0,57,NO,,6,15,3
+1,Bahrain GP,Bahrain,Bahrain International Circuit,Street,57,STR,Lance Stroll,Aston Martin,Canadian,10,88.679,0.557,8,4,NO,0,57,NO,,2,4,7
+1,Bahrain GP,Bahrain,Bahrain International Circuit,Street,57,PIA,Oscar Piastri,McLaren,Australian,8,88.434,0.431,7,6,NO,0,57,NO,,1,6,7
+2,Saudi Arabian GP,Saudi Arabia,Jeddah Corniche Circuit,Street,50,VER,Max Verstappen,Red Bull,Dutch,1,72.324,0.118,1,25,YES,1,50,NO,,0,45,1
+2,Saudi Arabian GP,Saudi Arabia,Jeddah Corniche Circuit,Street,50,PER,Sergio Perez,Red Bull,Mexican,2,72.244,0.205,2,18,NO,0,50,NO,,0,26,2
+2,Saudi Arabian GP,Saudi Arabia,Jeddah Corniche Circuit,Street,50,ALO,Fernando Alonso,Aston Martin,Spanish,5,72.334,0.351,6,8,NO,0,50,NO,,-1,20,4
+2,Saudi Arabian GP,Saudi Arabia,Jeddah Corniche Circuit,Street,50,HAM,Lewis Hamilton,Mercedes,British,3,72.387,0.279,4,12,NO,0,50,NO,,-1,12,6
+2,Saudi Arabian GP,Saudi Arabia,Jeddah Corniche Circuit,Street,50,SAI,Carlos Sainz,Ferrari,Spanish,6,72.565,0.429,5,10,NO,0,50,NO,,1,35,2
+2,Saudi Arabian GP,Saudi Arabia,Jeddah Corniche Circuit,Street,50,LEC,Charles Leclerc,Ferrari,Monegasque,4,72.319,0.333,3,15,NO,0,50,NO,,1,17,5
+2,Saudi Arabian GP,Saudi Arabia,Jeddah Corniche Circuit,Street,50,NOR,Lando Norris,McLaren,British,9,72.440,0.499,7,6,NO,0,50,NO,,2,16,6
+2,Saudi Arabian GP,Saudi Arabia,Jeddah Corniche Circuit,Street,50,RUS,George Russell,Mercedes,British,7,72.480,0.457,DNF,0,NO,0,23,YES,Brake Failure,,15,7
+2,Saudi Arabian GP,Saudi Arabia,Jeddah Corniche Circuit,Street,50,STR,Lance Stroll,Aston Martin,Canadian,10,72.649,0.614,8,4,NO,0,50,NO,,2,8,9
+2,Saudi Arabian GP,Saudi Arabia,Jeddah Corniche Circuit,Street,50,PIA,Oscar Piastri,McLaren,Australian,8,72.609,0.468,9,2,NO,0,50,NO,,-1,8,10
+3,Australian GP,Australia,Albert Park Circuit,Permanent,58,VER,Max Verstappen,Red Bull,Dutch,2,82.534,0.112,1,25,YES,1,58,NO,,1,71,1
+3,Australian GP,Australia,Albert Park Circuit,Permanent,58,PER,Sergio Perez,Red Bull,Mexican,1,82.553,0.068,DNF,0,NO,0,39,YES,Collision,,26,3
+3,Australian GP,Australia,Albert Park Circuit,Permanent,58,ALO,Fernando Alonso,Aston Martin,Spanish,4,82.696,0.215,DNF,0,NO,0,33,YES,Suspension,,20,4
+3,Australian GP,Australia,Albert Park Circuit,Permanent,58,HAM,Lewis Hamilton,Mercedes,British,7,82.819,0.452,2,18,NO,0,58,NO,,5,30,3
+3,Australian GP,Australia,Albert Park Circuit,Permanent,58,SAI,Carlos Sainz,Ferrari,Spanish,6,82.660,0.412,DNF,0,NO,0,28,YES,Puncture,,35,2
+3,Australian GP,Australia,Albert Park Circuit,Permanent,58,LEC,Charles Leclerc,Ferrari,Monegasque,3,82.683,0.152,5,10,NO,0,58,NO,,-2,27,4
+3,Australian GP,Australia,Albert Park Circuit,Permanent,58,NOR,Lando Norris,McLaren,British,5,82.744,0.352,7,6,NO,0,58,NO,,-2,22,6
+3,Australian GP,Australia,Albert Park Circuit,Permanent,58,RUS,George Russell,Mercedes,British,8,82.753,0.460,3,15,NO,0,58,NO,,5,30,4
+3,Australian GP,Australia,Albert Park Circuit,Permanent,58,STR,Lance Stroll,Aston Martin,Canadian,9,83.110,0.562,6,8,NO,0,58,NO,,3,16,9
+3,Australian GP,Australia,Albert Park Circuit,Permanent,58,PIA,Oscar Piastri,McLaren,Australian,10,82.886,0.595,4,12,NO,0,58,NO,,6,20,9
+4,Azerbaijan GP,Azerbaijan,Baku City Circuit,Street,51,VER,Max Verstappen,Red Bull,Dutch,1,72.065,0.000,1,25,NO,0,51,NO,,0,96,1
+4,Azerbaijan GP,Azerbaijan,Baku City Circuit,Street,51,PER,Sergio Perez,Red Bull,Mexican,2,72.024,0.250,4,12,NO,0,51,NO,,-2,38,2
+4,Azerbaijan GP,Azerbaijan,Baku City Circuit,Street,51,ALO,Fernando Alonso,Aston Martin,Spanish,3,72.162,0.257,2,18,NO,0,51,NO,,1,38,3
+4,Azerbaijan GP,Azerbaijan,Baku City Circuit,Street,51,HAM,Lewis Hamilton,Mercedes,British,7,72.373,0.415,6,8,NO,0,51,NO,,1,38,4
+4,Azerbaijan GP,Azerbaijan,Baku City Circuit,Street,51,SAI,Carlos Sainz,Ferrari,Spanish,5,72.254,0.338,3,15,NO,0,51,NO,,2,50,2
+4,Azerbaijan GP,Azerbaijan,Baku City Circuit,Street,51,LEC,Charles Leclerc,Ferrari,Monegasque,4,72.227,0.266,5,10,YES,1,51,NO,,-1,38,6
+4,Azerbaijan GP,Azerbaijan,Baku City Circuit,Street,51,NOR,Lando Norris,McLaren,British,8,72.452,0.442,7,6,NO,0,51,NO,,1,28,8
+4,Azerbaijan GP,Azerbaijan,Baku City Circuit,Street,51,RUS,George Russell,Mercedes,British,6,72.397,0.368,8,4,NO,0,51,NO,,-2,34,7
+4,Azerbaijan GP,Azerbaijan,Baku City Circuit,Street,51,STR,Lance Stroll,Aston Martin,Canadian,10,72.546,0.665,10,1,NO,0,51,NO,,0,17,10
+4,Azerbaijan GP,Azerbaijan,Baku City Circuit,Street,51,PIA,Oscar Piastri,McLaren,Australian,9,72.618,0.586,9,2,NO,0,51,NO,,0,22,9
+5,Miami GP,USA,Miami International Autodrome,Street,57,VER,Max Verstappen,Red Bull,Dutch,1,87.220,0.000,2,18,NO,0,57,NO,,-1,114,1
+5,Miami GP,USA,Miami International Autodrome,Street,57,PER,Sergio Perez,Red Bull,Mexican,2,87.455,0.131,1,25,NO,0,57,NO,,1,63,2
+5,Miami GP,USA,Miami International Autodrome,Street,57,ALO,Fernando Alonso,Aston Martin,Spanish,4,87.533,0.246,5,10,YES,1,57,NO,,-1,49,4
+5,Miami GP,USA,Miami International Autodrome,Street,57,HAM,Lewis Hamilton,Mercedes,British,8,87.457,0.389,7,6,NO,0,57,NO,,1,44,5
+5,Miami GP,USA,Miami International Autodrome,Street,57,SAI,Carlos Sainz,Ferrari,Spanish,5,87.581,0.312,3,15,NO,0,57,NO,,2,65,2
+5,Miami GP,USA,Miami International Autodrome,Street,57,LEC,Charles Leclerc,Ferrari,Monegasque,3,87.456,0.182,4,12,NO,0,57,NO,,-1,50,4
+5,Miami GP,USA,Miami International Autodrome,Street,57,NOR,Lando Norris,McLaren,British,6,87.543,0.362,6,8,NO,0,57,NO,,0,36,7
+5,Miami GP,USA,Miami International Autodrome,Street,57,RUS,George Russell,Mercedes,British,7,87.634,0.364,8,4,NO,0,57,NO,,-1,38,7
+5,Miami GP,USA,Miami International Autodrome,Street,57,STR,Lance Stroll,Aston Martin,Canadian,10,87.729,0.676,9,2,NO,0,57,NO,,1,19,10
+5,Miami GP,USA,Miami International Autodrome,Street,57,PIA,Oscar Piastri,McLaren,Australian,9,87.648,0.434,DNF,0,NO,0,44,YES,Hydraulics,,22,9
+6,Monaco GP,Monaco,Circuit de Monaco,Street,78,VER,Max Verstappen,Red Bull,Dutch,1,74.746,0.118,1,25,YES,1,78,NO,,0,140,1
+6,Monaco GP,Monaco,Circuit de Monaco,Street,78,PER,Sergio Perez,Red Bull,Mexican,4,74.702,0.213,4,12,NO,0,78,NO,,0,75,2
+6,Monaco GP,Monaco,Circuit de Monaco,Street,78,ALO,Fernando Alonso,Aston Martin,Spanish,6,74.866,0.335,2,18,NO,0,78,NO,,4,67,3
+6,Monaco GP,Monaco,Circuit de Monaco,Street,78,HAM,Lewis Hamilton,Mercedes,British,5,74.982,0.320,6,8,NO,0,78,NO,,-1,52,5
+6,Monaco GP,Monaco,Circuit de Monaco,Street,78,SAI,Carlos Sainz,Ferrari,Spanish,3,74.753,0.208,7,6,NO,0,78,NO,,-4,71,3
+6,Monaco GP,Monaco,Circuit de Monaco,Street,78,LEC,Charles Leclerc,Ferrari,Monegasque,2,74.596,0.126,8,4,NO,0,78,NO,,-6,54,5
+6,Monaco GP,Monaco,Circuit de Monaco,Street,78,NOR,Lando Norris,McLaren,British,7,74.887,0.360,3,15,NO,0,78,NO,,4,51,7
+6,Monaco GP,Monaco,Circuit de Monaco,Street,78,RUS,George Russell,Mercedes,British,8,74.987,0.435,10,1,NO,0,78,NO,,-2,39,8
+6,Monaco GP,Monaco,Circuit de Monaco,Street,78,STR,Lance Stroll,Aston Martin,Canadian,10,75.233,0.681,9,2,NO,0,78,NO,,1,21,10
+6,Monaco GP,Monaco,Circuit de Monaco,Street,78,PIA,Oscar Piastri,McLaren,Australian,9,75.029,0.659,5,10,NO,0,78,NO,,4,32,9
+7,Spanish GP,Spain,Circuit de Barcelona-Catalunya,Permanent,66,VER,Max Verstappen,Red Bull,Dutch,2,79.919,0.160,1,25,NO,0,66,NO,,1,165,1
+7,Spanish GP,Spain,Circuit de Barcelona-Catalunya,Permanent,66,PER,Sergio Perez,Red Bull,Mexican,1,79.897,0.059,3,15,YES,1,66,NO,,-2,91,2
+7,Spanish GP,Spain,Circuit de Barcelona-Catalunya,Permanent,66,ALO,Fernando Alonso,Aston Martin,Spanish,4,80.114,0.273,4,12,NO,0,66,NO,,0,79,3
+7,Spanish GP,Spain,Circuit de Barcelona-Catalunya,Permanent,66,HAM,Lewis Hamilton,Mercedes,British,3,80.081,0.244,2,18,NO,0,66,NO,,1,70,5
+7,Spanish GP,Spain,Circuit de Barcelona-Catalunya,Permanent,66,SAI,Carlos Sainz,Ferrari,Spanish,6,79.950,0.284,5,10,NO,0,66,NO,,1,81,3
+7,Spanish GP,Spain,Circuit de Barcelona-Catalunya,Permanent,66,LEC,Charles Leclerc,Ferrari,Monegasque,5,79.890,0.279,8,4,NO,0,66,NO,,-3,58,6
+7,Spanish GP,Spain,Circuit de Barcelona-Catalunya,Permanent,66,NOR,Lando Norris,McLaren,British,8,80.169,0.447,DNF,0,NO,0,20,YES,Suspension,,51,7
+7,Spanish GP,Spain,Circuit de Barcelona-Catalunya,Permanent,66,RUS,George Russell,Mercedes,British,7,80.163,0.447,9,2,NO,0,66,NO,,-2,41,8
+7,Spanish GP,Spain,Circuit de Barcelona-Catalunya,Permanent,66,STR,Lance Stroll,Aston Martin,Canadian,10,80.376,0.696,7,6,NO,0,66,NO,,3,27,10
+7,Spanish GP,Spain,Circuit de Barcelona-Catalunya,Permanent,66,PIA,Oscar Piastri,McLaren,Australian,9,80.264,0.640,6,8,NO,0,66,NO,,3,40,9
+8,Canadian GP,Canada,Circuit Gilles Villeneuve,Street,70,VER,Max Verstappen,Red Bull,Dutch,1,73.783,0.000,1,25,NO,0,70,NO,,0,190,1
+8,Canadian GP,Canada,Circuit Gilles Villeneuve,Street,70,PER,Sergio Perez,Red Bull,Mexican,2,73.961,0.097,2,18,YES,1,70,NO,,0,110,2
+8,Canadian GP,Canada,Circuit Gilles Villeneuve,Street,70,ALO,Fernando Alonso,Aston Martin,Spanish,8,74.055,0.405,3,15,NO,0,70,NO,,5,94,3
+8,Canadian GP,Canada,Circuit Gilles Villeneuve,Street,70,HAM,Lewis Hamilton,Mercedes,British,7,74.082,0.361,DNF,0,NO,0,40,YES,Hydraulics,,70,5
+8,Canadian GP,Canada,Circuit Gilles Villeneuve,Street,70,SAI,Carlos Sainz,Ferrari,Spanish,3,74.117,0.244,DNF,0,NO,0,46,YES,Collision,,81,4
+8,Canadian GP,Canada,Circuit Gilles Villeneuve,Street,70,LEC,Charles Leclerc,Ferrari,Monegasque,6,74.059,0.354,4,12,NO,0,70,NO,,2,70,6
+8,Canadian GP,Canada,Circuit Gilles Villeneuve,Street,70,NOR,Lando Norris,McLaren,British,5,74.160,0.346,6,8,NO,0,70,NO,,-1,59,7
+8,Canadian GP,Canada,Circuit Gilles Villeneuve,Street,70,RUS,George Russell,Mercedes,British,4,74.203,0.311,7,6,NO,0,70,NO,,-3,47,8
+8,Canadian GP,Canada,Circuit Gilles Villeneuve,Street,70,STR,Lance Stroll,Aston Martin,Canadian,10,74.526,0.740,8,4,NO,0,70,NO,,2,31,10
+8,Canadian GP,Canada,Circuit Gilles Villeneuve,Street,70,PIA,Oscar Piastri,McLaren,Australian,9,74.304,0.476,5,10,NO,0,70,NO,,4,50,8
+9,Austrian GP,Austria,Red Bull Ring,Permanent,71,VER,Max Verstappen,Red Bull,Dutch,2,64.031,0.082,1,25,NO,0,71,NO,,1,215,1
+9,Austrian GP,Austria,Red Bull Ring,Permanent,71,PER,Sergio Perez,Red Bull,Mexican,1,64.073,0.028,5,10,NO,0,71,NO,,-4,120,2
+9,Austrian GP,Austria,Red Bull Ring,Permanent,71,ALO,Fernando Alonso,Aston Martin,Spanish,4,64.240,0.280,2,18,NO,0,71,NO,,2,112,3
+9,Austrian GP,Austria,Red Bull Ring,Permanent,71,HAM,Lewis Hamilton,Mercedes,British,8,64.516,0.466,4,12,NO,0,71,NO,,4,82,4
+9,Austrian GP,Austria,Red Bull Ring,Permanent,71,SAI,Carlos Sainz,Ferrari,Spanish,6,64.241,0.350,6,8,YES,1,71,NO,,0,90,4
+9,Austrian GP,Austria,Red Bull Ring,Permanent,71,LEC,Charles Leclerc,Ferrari,Monegasque,5,64.188,0.282,3,15,NO,0,71,NO,,2,85,5
+9,Austrian GP,Austria,Red Bull Ring,Permanent,71,NOR,Lando Norris,McLaren,British,3,64.550,0.259,DNF,0,NO,0,26,YES,Suspension,,59,7
+9,Austrian GP,Austria,Red Bull Ring,Permanent,71,RUS,George Russell,Mercedes,British,7,64.387,0.370,8,4,NO,0,71,NO,,-1,51,8
+9,Austrian GP,Austria,Red Bull Ring,Permanent,71,STR,Lance Stroll,Aston Martin,Canadian,10,64.776,0.616,7,6,NO,0,71,NO,,3,37,10
+9,Austrian GP,Austria,Red Bull Ring,Permanent,71,PIA,Oscar Piastri,McLaren,Australian,9,64.593,0.547,9,2,NO,0,71,NO,,0,52,8
+10,British GP,UK,Silverstone Circuit,Permanent,52,VER,Max Verstappen,Red Bull,Dutch,1,85.243,0.000,1,25,NO,0,52,NO,,0,240,1
+10,British GP,UK,Silverstone Circuit,Permanent,52,PER,Sergio Perez,Red Bull,Mexican,2,85.472,0.135,DNF,0,NO,0,34,YES,Hydraulics,,120,2
+10,British GP,UK,Silverstone Circuit,Permanent,52,ALO,Fernando Alonso,Aston Martin,Spanish,4,85.566,0.273,2,18,NO,0,52,NO,,2,130,2
+10,British GP,UK,Silverstone Circuit,Permanent,52,HAM,Lewis Hamilton,Mercedes,British,5,85.470,0.311,4,12,NO,0,52,NO,,1,94,4
+10,British GP,UK,Silverstone Circuit,Permanent,52,SAI,Carlos Sainz,Ferrari,Spanish,7,85.609,0.402,6,8,YES,1,52,NO,,1,99,4
+10,British GP,UK,Silverstone Circuit,Permanent,52,LEC,Charles Leclerc,Ferrari,Monegasque,3,85.540,0.223,5,10,NO,0,52,NO,,-2,95,5
+10,British GP,UK,Silverstone Circuit,Permanent,52,NOR,Lando Norris,McLaren,British,6,85.668,0.358,DNF,0,NO,0,11,YES,Suspension,,59,7
+10,British GP,UK,Silverstone Circuit,Permanent,52,RUS,George Russell,Mercedes,British,8,85.544,0.445,3,15,NO,0,52,NO,,5,66,7
+10,British GP,UK,Silverstone Circuit,Permanent,52,STR,Lance Stroll,Aston Martin,Canadian,9,85.926,0.601,8,4,NO,0,52,NO,,1,41,10
+10,British GP,UK,Silverstone Circuit,Permanent,52,PIA,Oscar Piastri,McLaren,Australian,10,85.750,0.658,7,6,NO,0,52,NO,,3,58,9
+11,Hungarian GP,Hungary,Hungaroring,Permanent,70,VER,Max Verstappen,Red Bull,Dutch,1,77.098,0.000,1,25,NO,0,70,NO,,0,265,1
+11,Hungarian GP,Hungary,Hungaroring,Permanent,70,PER,Sergio Perez,Red Bull,Mexican,2,77.135,0.121,2,18,YES,1,70,NO,,0,139,2
+11,Hungarian GP,Hungary,Hungaroring,Permanent,70,ALO,Fernando Alonso,Aston Martin,Spanish,3,77.424,0.160,4,12,NO,0,70,NO,,-1,142,2
+11,Hungarian GP,Hungary,Hungaroring,Permanent,70,HAM,Lewis Hamilton,Mercedes,British,4,77.378,0.277,3,15,NO,0,70,NO,,1,109,4
+11,Hungarian GP,Hungary,Hungaroring,Permanent,70,SAI,Carlos Sainz,Ferrari,Spanish,5,77.359,0.299,6,8,NO,0,70,NO,,-1,107,5
+11,Hungarian GP,Hungary,Hungaroring,Permanent,70,LEC,Charles Leclerc,Ferrari,Monegasque,6,77.375,0.303,9,2,NO,0,70,NO,,-3,97,6
+11,Hungarian GP,Hungary,Hungaroring,Permanent,70,NOR,Lando Norris,McLaren,British,8,77.543,0.486,5,10,NO,0,70,NO,,3,69,7
+11,Hungarian GP,Hungary,Hungaroring,Permanent,70,RUS,George Russell,Mercedes,British,7,77.538,0.401,DNF,0,NO,0,51,YES,Engine Failure,,66,8
+11,Hungarian GP,Hungary,Hungaroring,Permanent,70,STR,Lance Stroll,Aston Martin,Canadian,10,77.832,0.687,8,4,NO,0,70,NO,,2,45,10
+11,Hungarian GP,Hungary,Hungaroring,Permanent,70,PIA,Oscar Piastri,McLaren,Australian,9,77.698,0.616,7,6,NO,0,70,NO,,2,64,9
+12,Belgian GP,Belgium,Circuit de Spa-Francorchamps,Permanent,44,VER,Max Verstappen,Red Bull,Dutch,1,105.309,0.000,1,25,NO,0,44,NO,,0,290,1
+12,Belgian GP,Belgium,Circuit de Spa-Francorchamps,Permanent,44,PER,Sergio Perez,Red Bull,Mexican,2,105.270,0.114,2,18,NO,0,44,NO,,0,157,2
+12,Belgian GP,Belgium,Circuit de Spa-Francorchamps,Permanent,44,ALO,Fernando Alonso,Aston Martin,Spanish,5,105.558,0.388,3,15,NO,0,44,NO,,2,157,3
+12,Belgian GP,Belgium,Circuit de Spa-Francorchamps,Permanent,44,HAM,Lewis Hamilton,Mercedes,British,6,105.575,0.397,DNF,0,NO,0,13,YES,Hydraulics,,109,4
+12,Belgian GP,Belgium,Circuit de Spa-Francorchamps,Permanent,44,SAI,Carlos Sainz,Ferrari,Spanish,4,105.443,0.318,6,8,NO,0,44,NO,,-2,115,4
+12,Belgian GP,Belgium,Circuit de Spa-Francorchamps,Permanent,44,LEC,Charles Leclerc,Ferrari,Monegasque,3,105.455,0.169,5,10,NO,0,44,NO,,-2,107,6
+12,Belgian GP,Belgium,Circuit de Spa-Francorchamps,Permanent,44,NOR,Lando Norris,McLaren,British,8,105.657,0.445,4,12,NO,0,44,NO,,4,81,7
+12,Belgian GP,Belgium,Circuit de Spa-Francorchamps,Permanent,44,RUS,George Russell,Mercedes,British,7,105.585,0.401,8,4,YES,1,44,NO,,-1,71,8
+12,Belgian GP,Belgium,Circuit de Spa-Francorchamps,Permanent,44,STR,Lance Stroll,Aston Martin,Canadian,10,105.837,0.639,7,6,NO,0,44,NO,,3,51,10
+12,Belgian GP,Belgium,Circuit de Spa-Francorchamps,Permanent,44,PIA,Oscar Piastri,McLaren,Australian,9,105.753,0.472,9,2,NO,0,44,NO,,0,66,9
+13,Dutch GP,Netherlands,Circuit Zandvoort,Permanent,72,VER,Max Verstappen,Red Bull,Dutch,1,70.145,0.150,3,15,NO,0,72,NO,,-2,305,1
+13,Dutch GP,Netherlands,Circuit Zandvoort,Permanent,72,PER,Sergio Perez,Red Bull,Mexican,3,70.196,0.266,1,25,YES,1,72,NO,,2,183,2
+13,Dutch GP,Netherlands,Circuit Zandvoort,Permanent,72,ALO,Fernando Alonso,Aston Martin,Spanish,2,70.301,0.187,2,18,NO,0,72,NO,,0,175,3
+13,Dutch GP,Netherlands,Circuit Zandvoort,Permanent,72,HAM,Lewis Hamilton,Mercedes,British,8,70.416,0.466,5,10,NO,0,72,NO,,3,119,4
+13,Dutch GP,Netherlands,Circuit Zandvoort,Permanent,72,SAI,Carlos Sainz,Ferrari,Spanish,5,70.353,0.291,4,12,NO,0,72,NO,,1,127,4
+13,Dutch GP,Netherlands,Circuit Zandvoort,Permanent,72,LEC,Charles Leclerc,Ferrari,Monegasque,4,70.254,0.285,8,4,NO,0,72,NO,,-4,111,6
+13,Dutch GP,Netherlands,Circuit Zandvoort,Permanent,72,NOR,Lando Norris,McLaren,British,6,70.519,0.355,7,6,NO,0,72,NO,,-1,87,7
+13,Dutch GP,Netherlands,Circuit Zandvoort,Permanent,72,RUS,George Russell,Mercedes,British,7,70.647,0.365,9,2,NO,0,72,NO,,-2,73,8
+13,Dutch GP,Netherlands,Circuit Zandvoort,Permanent,72,STR,Lance Stroll,Aston Martin,Canadian,10,70.796,0.701,10,1,NO,0,72,NO,,0,52,10
+13,Dutch GP,Netherlands,Circuit Zandvoort,Permanent,72,PIA,Oscar Piastri,McLaren,Australian,9,70.618,0.537,6,8,NO,0,72,NO,,3,74,8
+14,Italian GP,Italy,Autodromo Nazionale Monza,Permanent,51,VER,Max Verstappen,Red Bull,Dutch,1,80.123,0.046,1,25,YES,1,51,NO,,0,331,1
+14,Italian GP,Italy,Autodromo Nazionale Monza,Permanent,51,PER,Sergio Perez,Red Bull,Mexican,2,80.404,0.118,2,18,NO,0,51,NO,,0,201,2
+14,Italian GP,Italy,Autodromo Nazionale Monza,Permanent,51,ALO,Fernando Alonso,Aston Martin,Spanish,4,80.243,0.225,3,15,NO,0,51,NO,,1,190,3
+14,Italian GP,Italy,Autodromo Nazionale Monza,Permanent,51,HAM,Lewis Hamilton,Mercedes,British,7,80.334,0.406,6,8,NO,0,51,NO,,1,127,4
+14,Italian GP,Italy,Autodromo Nazionale Monza,Permanent,51,SAI,Carlos Sainz,Ferrari,Spanish,8,80.468,0.423,4,12,NO,0,51,NO,,4,139,4
+14,Italian GP,Italy,Autodromo Nazionale Monza,Permanent,51,LEC,Charles Leclerc,Ferrari,Monegasque,3,80.486,0.206,5,10,NO,0,51,NO,,-2,121,6
+14,Italian GP,Italy,Autodromo Nazionale Monza,Permanent,51,NOR,Lando Norris,McLaren,British,5,80.467,0.345,7,6,NO,0,51,NO,,-2,93,7
+14,Italian GP,Italy,Autodromo Nazionale Monza,Permanent,51,RUS,George Russell,Mercedes,British,6,80.481,0.381,DNF,0,NO,0,15,YES,Brake Failure,,73,9
+14,Italian GP,Italy,Autodromo Nazionale Monza,Permanent,51,STR,Lance Stroll,Aston Martin,Canadian,10,80.829,0.634,9,2,NO,0,51,NO,,1,54,10
+14,Italian GP,Italy,Autodromo Nazionale Monza,Permanent,51,PIA,Oscar Piastri,McLaren,Australian,9,80.564,0.471,8,4,NO,0,51,NO,,1,78,8
+15,Singapore GP,Singapore,Marina Bay Street Circuit,Street,62,VER,Max Verstappen,Red Bull,Dutch,4,101.995,0.175,1,25,YES,1,62,NO,,3,357,1
+15,Singapore GP,Singapore,Marina Bay Street Circuit,Street,62,PER,Sergio Perez,Red Bull,Mexican,3,102.011,0.166,2,18,NO,0,62,NO,,1,219,2
+15,Singapore GP,Singapore,Marina Bay Street Circuit,Street,62,ALO,Fernando Alonso,Aston Martin,Spanish,2,102.227,0.160,5,10,NO,0,62,NO,,-3,200,3
+15,Singapore GP,Singapore,Marina Bay Street Circuit,Street,62,HAM,Lewis Hamilton,Mercedes,British,8,102.347,0.430,6,8,NO,0,62,NO,,2,135,5
+15,Singapore GP,Singapore,Marina Bay Street Circuit,Street,62,SAI,Carlos Sainz,Ferrari,Spanish,5,102.316,0.228,3,15,NO,0,62,NO,,2,154,4
+15,Singapore GP,Singapore,Marina Bay Street Circuit,Street,62,LEC,Charles Leclerc,Ferrari,Monegasque,1,102.175,0.159,7,6,NO,0,62,NO,,-6,127,6
+15,Singapore GP,Singapore,Marina Bay Street Circuit,Street,62,NOR,Lando Norris,McLaren,British,6,102.237,0.305,8,4,NO,0,62,NO,,-2,97,7
+15,Singapore GP,Singapore,Marina Bay Street Circuit,Street,62,RUS,George Russell,Mercedes,British,7,102.229,0.423,4,12,NO,0,62,NO,,3,85,8
+15,Singapore GP,Singapore,Marina Bay Street Circuit,Street,62,STR,Lance Stroll,Aston Martin,Canadian,10,102.602,0.602,10,1,NO,0,62,NO,,0,55,10
+15,Singapore GP,Singapore,Marina Bay Street Circuit,Street,62,PIA,Oscar Piastri,McLaren,Australian,9,102.537,0.570,9,2,NO,0,62,NO,,0,80,9
+16,Japanese GP,Japan,Suzuka International Racing Course,Permanent,53,VER,Max Verstappen,Red Bull,Dutch,1,90.803,0.110,1,25,YES,1,53,NO,,0,383,1
+16,Japanese GP,Japan,Suzuka International Racing Course,Permanent,53,PER,Sergio Perez,Red Bull,Mexican,2,91.027,0.200,3,15,NO,0,53,NO,,-1,234,2
+16,Japanese GP,Japan,Suzuka International Racing Course,Permanent,53,ALO,Fernando Alonso,Aston Martin,Spanish,7,91.219,0.379,2,18,NO,0,53,NO,,5,218,3
+16,Japanese GP,Japan,Suzuka International Racing Course,Permanent,53,HAM,Lewis Hamilton,Mercedes,British,3,91.231,0.236,5,10,NO,0,53,NO,,-2,145,5
+16,Japanese GP,Japan,Suzuka International Racing Course,Permanent,53,SAI,Carlos Sainz,Ferrari,Spanish,4,91.120,0.283,DNF,0,NO,0,31,YES,Brake Failure,,154,4
+16,Japanese GP,Japan,Suzuka International Racing Course,Permanent,53,LEC,Charles Leclerc,Ferrari,Monegasque,6,91.142,0.322,7,6,NO,0,53,NO,,-1,133,6
+16,Japanese GP,Japan,Suzuka International Racing Course,Permanent,53,NOR,Lando Norris,McLaren,British,5,91.218,0.304,6,8,NO,0,53,NO,,-1,105,7
+16,Japanese GP,Japan,Suzuka International Racing Course,Permanent,53,RUS,George Russell,Mercedes,British,8,91.171,0.394,4,12,NO,0,53,NO,,4,97,8
+16,Japanese GP,Japan,Suzuka International Racing Course,Permanent,53,STR,Lance Stroll,Aston Martin,Canadian,10,91.296,0.767,9,2,NO,0,53,NO,,1,57,10
+16,Japanese GP,Japan,Suzuka International Racing Course,Permanent,53,PIA,Oscar Piastri,McLaren,Australian,9,91.354,0.460,8,4,NO,0,53,NO,,1,84,9
+17,Qatar GP,Qatar,Losail International Circuit,Permanent,57,VER,Max Verstappen,Red Bull,Dutch,1,83.843,0.000,1,25,YES,1,57,NO,,0,409,1
+17,Qatar GP,Qatar,Losail International Circuit,Permanent,57,PER,Sergio Perez,Red Bull,Mexican,2,83.945,0.133,3,15,NO,0,57,NO,,-1,249,2
+17,Qatar GP,Qatar,Losail International Circuit,Permanent,57,ALO,Fernando Alonso,Aston Martin,Spanish,3,83.897,0.224,4,12,NO,0,57,NO,,-1,230,3
+17,Qatar GP,Qatar,Losail International Circuit,Permanent,57,HAM,Lewis Hamilton,Mercedes,British,4,84.047,0.242,6,8,NO,0,57,NO,,-2,153,5
+17,Qatar GP,Qatar,Losail International Circuit,Permanent,57,SAI,Carlos Sainz,Ferrari,Spanish,7,84.009,0.320,8,4,NO,0,57,NO,,-1,158,4
+17,Qatar GP,Qatar,Losail International Circuit,Permanent,57,LEC,Charles Leclerc,Ferrari,Monegasque,5,83.906,0.247,2,18,NO,0,57,NO,,3,151,6
+17,Qatar GP,Qatar,Losail International Circuit,Permanent,57,NOR,Lando Norris,McLaren,British,8,84.209,0.396,10,1,NO,0,57,NO,,-2,106,7
+17,Qatar GP,Qatar,Losail International Circuit,Permanent,57,RUS,George Russell,Mercedes,British,6,84.002,0.310,5,10,NO,0,57,NO,,1,107,7
+17,Qatar GP,Qatar,Losail International Circuit,Permanent,57,STR,Lance Stroll,Aston Martin,Canadian,10,84.292,0.531,9,2,NO,0,57,NO,,1,59,10
+17,Qatar GP,Qatar,Losail International Circuit,Permanent,57,PIA,Oscar Piastri,McLaren,Australian,9,84.322,0.512,7,6,NO,0,57,NO,,2,90,9
+18,United States GP,USA,Circuit of the Americas,Permanent,56,VER,Max Verstappen,Red Bull,Dutch,1,95.530,0.087,1,25,NO,0,56,NO,,0,434,1
+18,United States GP,USA,Circuit of the Americas,Permanent,56,PER,Sergio Perez,Red Bull,Mexican,2,95.733,0.227,5,10,NO,0,56,NO,,-3,259,2
+18,United States GP,USA,Circuit of the Americas,Permanent,56,ALO,Fernando Alonso,Aston Martin,Spanish,3,95.670,0.245,3,15,NO,0,56,NO,,0,245,3
+18,United States GP,USA,Circuit of the Americas,Permanent,56,HAM,Lewis Hamilton,Mercedes,British,6,95.864,0.366,2,18,NO,0,56,NO,,4,171,4
+18,United States GP,USA,Circuit of the Americas,Permanent,56,SAI,Carlos Sainz,Ferrari,Spanish,5,95.730,0.266,7,6,NO,0,56,NO,,-2,164,5
+18,United States GP,USA,Circuit of the Americas,Permanent,56,LEC,Charles Leclerc,Ferrari,Monegasque,4,95.794,0.252,6,8,YES,1,56,NO,,-2,160,6
+18,United States GP,USA,Circuit of the Americas,Permanent,56,NOR,Lando Norris,McLaren,British,7,95.815,0.486,8,4,NO,0,56,NO,,-1,110,7
+18,United States GP,USA,Circuit of the Americas,Permanent,56,RUS,George Russell,Mercedes,British,8,95.995,0.518,4,12,NO,0,56,NO,,4,119,7
+18,United States GP,USA,Circuit of the Americas,Permanent,56,STR,Lance Stroll,Aston Martin,Canadian,10,96.166,0.647,10,1,NO,0,56,NO,,0,60,10
+18,United States GP,USA,Circuit of the Americas,Permanent,56,PIA,Oscar Piastri,McLaren,Australian,9,96.088,0.602,9,2,NO,0,56,NO,,0,92,9
+19,Mexico City GP,Mexico,Autodromo Hermanos Rodriguez,Permanent,71,VER,Max Verstappen,Red Bull,Dutch,1,78.676,0.000,DNF,0,NO,0,43,YES,Puncture,,434,1
+19,Mexico City GP,Mexico,Autodromo Hermanos Rodriguez,Permanent,71,PER,Sergio Perez,Red Bull,Mexican,2,78.729,0.049,4,12,YES,1,71,NO,,-2,272,2
+19,Mexico City GP,Mexico,Autodromo Hermanos Rodriguez,Permanent,71,ALO,Fernando Alonso,Aston Martin,Spanish,4,78.742,0.273,3,15,NO,0,71,NO,,1,260,3
+19,Mexico City GP,Mexico,Autodromo Hermanos Rodriguez,Permanent,71,HAM,Lewis Hamilton,Mercedes,British,6,78.821,0.329,1,25,NO,0,71,NO,,5,196,4
+19,Mexico City GP,Mexico,Autodromo Hermanos Rodriguez,Permanent,71,SAI,Carlos Sainz,Ferrari,Spanish,8,78.853,0.414,5,10,NO,0,71,NO,,3,174,5
+19,Mexico City GP,Mexico,Autodromo Hermanos Rodriguez,Permanent,71,LEC,Charles Leclerc,Ferrari,Monegasque,3,78.891,0.192,2,18,NO,0,71,NO,,1,178,5
+19,Mexico City GP,Mexico,Autodromo Hermanos Rodriguez,Permanent,71,NOR,Lando Norris,McLaren,British,5,78.921,0.310,6,8,NO,0,71,NO,,-1,118,8
+19,Mexico City GP,Mexico,Autodromo Hermanos Rodriguez,Permanent,71,RUS,George Russell,Mercedes,British,7,79.069,0.338,7,6,NO,0,71,NO,,0,125,7
+19,Mexico City GP,Mexico,Autodromo Hermanos Rodriguez,Permanent,71,STR,Lance Stroll,Aston Martin,Canadian,10,79.100,0.547,8,4,NO,0,71,NO,,2,64,10
+19,Mexico City GP,Mexico,Autodromo Hermanos Rodriguez,Permanent,71,PIA,Oscar Piastri,McLaren,Australian,9,79.175,0.500,9,2,NO,0,71,NO,,0,94,9
+20,São Paulo GP,Brazil,Autodromo Jose Carlos Pace,Permanent,71,VER,Max Verstappen,Red Bull,Dutch,1,71.600,0.045,1,25,NO,0,71,NO,,0,459,1
+20,São Paulo GP,Brazil,Autodromo Jose Carlos Pace,Permanent,71,PER,Sergio Perez,Red Bull,Mexican,2,71.673,0.094,DNF,0,NO,0,17,YES,Hydraulics,,272,2
+20,São Paulo GP,Brazil,Autodromo Jose Carlos Pace,Permanent,71,ALO,Fernando Alonso,Aston Martin,Spanish,4,71.680,0.328,2,18,YES,1,71,NO,,2,279,2
+20,São Paulo GP,Brazil,Autodromo Jose Carlos Pace,Permanent,71,HAM,Lewis Hamilton,Mercedes,British,8,71.738,0.428,3,15,NO,0,71,NO,,5,211,4
+20,São Paulo GP,Brazil,Autodromo Jose Carlos Pace,Permanent,71,SAI,Carlos Sainz,Ferrari,Spanish,5,71.743,0.370,4,12,NO,0,71,NO,,1,186,5
+20,São Paulo GP,Brazil,Autodromo Jose Carlos Pace,Permanent,71,LEC,Charles Leclerc,Ferrari,Monegasque,3,71.856,0.212,6,8,NO,0,71,NO,,-3,186,6
+20,São Paulo GP,Brazil,Autodromo Jose Carlos Pace,Permanent,71,NOR,Lando Norris,McLaren,British,7,71.761,0.415,7,6,NO,0,71,NO,,0,124,8
+20,São Paulo GP,Brazil,Autodromo Jose Carlos Pace,Permanent,71,RUS,George Russell,Mercedes,British,6,71.806,0.379,5,10,NO,0,71,NO,,1,135,7
+20,São Paulo GP,Brazil,Autodromo Jose Carlos Pace,Permanent,71,STR,Lance Stroll,Aston Martin,Canadian,10,71.985,0.762,9,2,NO,0,71,NO,,1,66,10
+20,São Paulo GP,Brazil,Autodromo Jose Carlos Pace,Permanent,71,PIA,Oscar Piastri,McLaren,Australian,9,71.994,0.451,8,4,NO,0,71,NO,,1,98,9
+21,Las Vegas GP,USA,Las Vegas Street Circuit,Street,50,VER,Max Verstappen,Red Bull,Dutch,1,91.092,0.068,1,25,YES,1,50,NO,,0,485,1
+21,Las Vegas GP,USA,Las Vegas Street Circuit,Street,50,PER,Sergio Perez,Red Bull,Mexican,2,91.282,0.234,6,8,NO,0,50,NO,,-4,280,2
+21,Las Vegas GP,USA,Las Vegas Street Circuit,Street,50,ALO,Fernando Alonso,Aston Martin,Spanish,6,91.178,0.371,2,18,NO,0,50,NO,,4,297,2
+21,Las Vegas GP,USA,Las Vegas Street Circuit,Street,50,HAM,Lewis Hamilton,Mercedes,British,8,91.443,0.432,7,6,NO,0,50,NO,,1,217,4
+21,Las Vegas GP,USA,Las Vegas Street Circuit,Street,50,SAI,Carlos Sainz,Ferrari,Spanish,5,91.215,0.370,3,15,NO,0,50,NO,,2,201,5
+21,Las Vegas GP,USA,Las Vegas Street Circuit,Street,50,LEC,Charles Leclerc,Ferrari,Monegasque,3,91.361,0.242,5,10,NO,0,50,NO,,-2,196,6
+21,Las Vegas GP,USA,Las Vegas Street Circuit,Street,50,NOR,Lando Norris,McLaren,British,4,91.443,0.328,4,12,NO,0,50,NO,,0,136,7
+21,Las Vegas GP,USA,Las Vegas Street Circuit,Street,50,RUS,George Russell,Mercedes,British,7,91.360,0.405,10,1,NO,0,50,NO,,-3,136,8
+21,Las Vegas GP,USA,Las Vegas Street Circuit,Street,50,STR,Lance Stroll,Aston Martin,Canadian,10,91.502,0.717,8,4,NO,0,50,NO,,2,70,10
+21,Las Vegas GP,USA,Las Vegas Street Circuit,Street,50,PIA,Oscar Piastri,McLaren,Australian,9,91.472,0.540,9,2,NO,0,50,NO,,0,100,9
+22,Abu Dhabi GP,UAE,Yas Marina Circuit,Street,58,VER,Max Verstappen,Red Bull,Dutch,1,82.560,0.000,1,25,NO,0,58,NO,,0,510,1
+22,Abu Dhabi GP,UAE,Yas Marina Circuit,Street,58,PER,Sergio Perez,Red Bull,Mexican,3,82.726,0.239,2,18,NO,0,58,NO,,1,298,2
+22,Abu Dhabi GP,UAE,Yas Marina Circuit,Street,58,ALO,Fernando Alonso,Aston Martin,Spanish,4,82.864,0.273,3,15,YES,1,58,NO,,1,313,2
+22,Abu Dhabi GP,UAE,Yas Marina Circuit,Street,58,HAM,Lewis Hamilton,Mercedes,British,6,82.910,0.444,7,6,NO,0,58,NO,,-1,223,4
+22,Abu Dhabi GP,UAE,Yas Marina Circuit,Street,58,SAI,Carlos Sainz,Ferrari,Spanish,5,82.988,0.312,4,12,NO,0,58,NO,,1,213,5
+22,Abu Dhabi GP,UAE,Yas Marina Circuit,Street,58,LEC,Charles Leclerc,Ferrari,Monegasque,2,82.781,0.201,8,4,NO,0,58,NO,,-6,200,6
+22,Abu Dhabi GP,UAE,Yas Marina Circuit,Street,58,NOR,Lando Norris,McLaren,British,7,83.062,0.469,6,8,NO,0,58,NO,,1,144,7
+22,Abu Dhabi GP,UAE,Yas Marina Circuit,Street,58,RUS,George Russell,Mercedes,British,8,82.912,0.499,5,10,NO,0,58,NO,,3,146,7
+22,Abu Dhabi GP,UAE,Yas Marina Circuit,Street,58,STR,Lance Stroll,Aston Martin,Canadian,10,83.262,0.768,9,2,NO,0,58,NO,,1,72,10
+22,Abu Dhabi GP,UAE,Yas Marina Circuit,Street,58,PIA,Oscar Piastri,McLaren,Australian,9,83.130,0.592,10,1,NO,0,58,NO,,-1,101,9
